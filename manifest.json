@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Runway: 4G home box data manager",
+  "version": "2.1.0",
+  "description": "Know if your data bundle will last until renewal. Usage history, run-out forecast and hidden speed controls for T30PRO 4G home boxes.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Runway",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "http://192.168.1.1/*",
+    "http://192.168.0.1/*",
+    "http://192.168.8.1/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "router_headers",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}

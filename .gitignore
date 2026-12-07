@@ -1,0 +1,14 @@
+# Chrome-generated when the extension is loaded unpacked
+_metadata/
+
+# Private working notes and design references (not part of the extension)
+previous context from antigravity
+assets/
+
+# Local junk
+*.pem
+*.crx
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
